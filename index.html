@@ -1,10 +1,15 @@
 <!DOCTYPE html>
-<!-- Taste & Tale V5.9 Production Build -->
+<!-- 茵夢 · 味典 YINMENG ATELIER V6.3 Production Build -->
 <html lang="zh-Hant">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Taste &amp; Tale 餐牌工坊 · 香港餐飲自助餐牌與三語導覽 (V5.9)</title>
+  <title>茵夢 · 味典 | YINMENG ATELIER · 香港飲食文化三語餐牌工坊 (V6.3)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet" />
+  <style id="dynamicPageRule">/* @page dynamically controlled by #dynamicPageRule */</style>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2048%2048%27%3E%3Crect%20width%3D%2748%27%20height%3D%2748%27%20rx%3D%2711%27%20fill%3D%27%230d253d%27/%3E%3Ccircle%20cx%3D%2724%27%20cy%3D%2724%27%20r%3D%2720%27%20fill%3D%27none%27%20stroke%3D%27%23d9c08e%27%20stroke-width%3D%271.6%27/%3E%3Cpath%20d%3D%27M18.6%2021.8C17.8%2019.4%2020%2018%2019%2015.6%27%20fill%3D%27none%27%20stroke%3D%27%237dd3fc%27%20stroke-width%3D%271.6%27%20stroke-linecap%3D%27round%27/%3E%3Cpath%20d%3D%27M24%2021C23%2018.2%2025.5%2016.4%2024.2%2013.2%27%20fill%3D%27none%27%20stroke%3D%27%23f3dfb4%27%20stroke-width%3D%271.7%27%20stroke-linecap%3D%27round%27/%3E%3Cpath%20d%3D%27M29.4%2021.8C28.6%2019.6%2030.6%2018.2%2029.7%2016%27%20fill%3D%27none%27%20stroke%3D%27%237dd3fc%27%20stroke-width%3D%271.6%27%20stroke-linecap%3D%27round%27/%3E%3Cpath%20d%3D%27M14.2%2024.4L36.2%2015.4%27%20stroke%3D%27%23e7cf9f%27%20stroke-width%3D%271.7%27%20stroke-linecap%3D%27round%27/%3E%3Cpath%20d%3D%27M15.8%2025.4L37.4%2018.8%27%20stroke%3D%27%23c9a561%27%20stroke-width%3D%271.5%27%20stroke-linecap%3D%27round%27/%3E%3Cpath%20d%3D%27M11.8%2025.6H36.2C35.6%2032.3%2030.8%2036%2024%2036C17.2%2036%2012.4%2032.3%2011.8%2025.6Z%27%20fill%3D%27%23ffffff%27/%3E%3Cpath%20d%3D%27M13.6%2028.2H34.4%27%20stroke%3D%27%237dd3fc%27%20stroke-width%3D%271.5%27%20stroke-linecap%3D%27round%27/%3E%3Cpath%20d%3D%27M18.8%2036H29.2L28.4%2038.2H19.6Z%27%20fill%3D%27%23d9c08e%27/%3E%3C/svg%3E" />
   <style>
     :root {
       --bg: #f4f7fb;
@@ -1513,6 +1518,758 @@
       .menu-paper, .menu-paper.fmt-tent { width: 100%; min-height: auto; }
     }
 
+    
+    /* ==================== V6.1 高訂餐飲美學升級（茵夢 · 味典 | YINMENG ATELIER） ==================== */
+    :root {
+      --serif: "Songti TC", "Noto Serif TC", "STSong", "PMingLiU", Georgia, "Times New Roman", serif;
+      --gold: #b89352;
+      --gold-light: #d9c08e;
+      --gold-line: rgba(184, 147, 82, 0.34);
+      --ivory: #fcfaf5;
+      --navy-deep: #0b1f33;
+    }
+
+    body {
+      background:
+        radial-gradient(960px 460px at 6% -6%, rgba(186, 230, 253, 0.36), transparent 60%),
+        radial-gradient(840px 400px at 94% 4%, rgba(217, 192, 142, 0.14), transparent 58%),
+        #f5f8fc;
+    }
+
+    /* 雙層高訂頁眉（頂部深海藍金細眉條 + 主頁眉清透瓷白紋章欄） */
+    .topbar {
+      padding: 0;
+      display: block;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid rgba(184, 147, 82, 0.28);
+      box-shadow: 0 4px 20px rgba(11, 31, 51, 0.05);
+    }
+    .atelier-ribbon {
+      background: linear-gradient(90deg, #0b1f33 0%, #123456 50%, #0b1f33 100%);
+      color: #d9c08e;
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 1.8px;
+      text-transform: uppercase;
+      padding: 6px 24px;
+      border-bottom: 1px solid rgba(217, 192, 142, 0.24);
+    }
+    .atelier-ribbon-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .atelier-ribbon .rb-sep {
+      color: rgba(217, 192, 142, 0.45);
+      margin: 0 8px;
+    }
+    .atelier-ribbon .rb-right {
+      color: rgba(226, 238, 250, 0.85);
+      letter-spacing: 1.3px;
+      font-weight: 600;
+    }
+
+    .topbar-main {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 13px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+
+    /* 品牌紋章與排印 */
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: nowrap;
+    }
+    .brand-emblem {
+      width: 52px;
+      height: 52px;
+      border-radius: 13px;
+      background: radial-gradient(circle at 30% 22%, #1b4b78 0%, #0d253d 70%, #091a2c 100%);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      box-shadow:
+        0 8px 18px rgba(11, 31, 51, 0.24),
+        inset 0 0 0 1px rgba(217, 192, 142, 0.62);
+      position: relative;
+      transition: transform 0.22s ease, box-shadow 0.22s ease;
+    }
+    .brand-emblem:hover {
+      transform: translateY(-1px);
+      box-shadow:
+        0 10px 22px rgba(11, 31, 51, 0.30),
+        inset 0 0 0 1.2px rgba(217, 192, 142, 0.88);
+    }
+    .brand-emblem svg { width: 42px; height: 42px; display: block; }
+    .cloche-ico {
+      width: 15px;
+      height: 15px;
+      display: inline-block;
+      vertical-align: -2.5px;
+      flex-shrink: 0;
+      color: var(--gold);
+    }
+    .guest-atelier-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .guest-atelier-kicker .cloche-ico { color: #d9c08e; }
+
+    .brand-lockup {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    .brand-primary-col h1 {
+      margin: 0;
+      font-family: var(--serif);
+      font-size: 22px;
+      font-weight: 900;
+      color: var(--navy);
+      letter-spacing: 3px;
+      line-height: 1.15;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .brand-en-sig {
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 2.6px;
+      color: var(--gold);
+      margin-top: 3px;
+      text-transform: uppercase;
+    }
+    .brand-vrule {
+      width: 1px;
+      height: 30px;
+      background: linear-gradient(180deg, transparent, rgba(184, 147, 82, 0.5), transparent);
+      flex-shrink: 0;
+    }
+    .brand-thesis-col {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .brand-thesis-zh {
+      font-family: var(--serif);
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--ink-body);
+      letter-spacing: 0.8px;
+    }
+    .brand-thesis-en {
+      font-size: 10.5px;
+      font-style: italic;
+      font-family: Georgia, serif;
+      color: #64748b;
+      letter-spacing: 0.3px;
+    }
+    .ver-pill {
+      font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--ivory);
+      color: #8f6b2f;
+      border: 1px solid rgba(184, 147, 82, 0.5);
+      font-size: 9.5px;
+      font-weight: 800;
+      letter-spacing: 1.2px;
+      padding: 2px 7px;
+      border-radius: 99px;
+      text-transform: uppercase;
+    }
+
+    /* 高訂底線式導航（取代生硬灰色膠囊框） */
+    .topbar-right {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .tabs {
+      display: inline-flex;
+      background: transparent;
+      padding: 0;
+      border-radius: 0;
+      gap: 6px;
+      border-bottom: 1px solid #e2e8f0;
+    }
+    .tab {
+      position: relative;
+      border: none;
+      background: transparent;
+      color: #516376;
+      padding: 6px 13px 9px;
+      border-radius: 0;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 1px;
+      transition: color 0.18s ease;
+    }
+    .tab .tab-sub {
+      font-size: 9px;
+      font-weight: 700;
+      letter-spacing: 1.4px;
+      text-transform: uppercase;
+      color: #94a3b8;
+    }
+    .tab:hover { color: var(--navy); }
+    .tab.active {
+      background: transparent;
+      color: var(--navy);
+      box-shadow: none;
+    }
+    .tab.active .tab-sub { color: var(--gold); }
+    .tab.active::after {
+      content: "";
+      position: absolute;
+      left: 8px;
+      right: 8px;
+      bottom: -1px;
+      height: 2.5px;
+      background: linear-gradient(90deg, var(--navy) 0%, var(--gold) 100%);
+      border-radius: 2px;
+    }
+
+    .script-switch {
+      border: 1px solid rgba(184, 147, 82, 0.38);
+      border-radius: 99px;
+      background: var(--ivory);
+      padding: 2px;
+    }
+    .script-switch button {
+      border-radius: 99px;
+      padding: 4px 10px;
+      font-size: 11px;
+      color: #64748b;
+    }
+    .script-switch button.active {
+      background: var(--navy);
+      color: #f8fafc;
+    }
+
+    main {
+      max-width: 1120px;
+      padding: 24px 22px 68px;
+    }
+
+    /* ==================== 首頁高訂文化宣言與實時餐牌陳列主視覺卡 ==================== */
+    .summary-card.hero-studio {
+      position: relative;
+      overflow: hidden;
+      background:
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56'%3E%3Cg fill='none' stroke='%23b89352' stroke-opacity='0.08' stroke-width='0.9'%3E%3Cpath d='M28 3L53 28L28 53L3 28Z'/%3E%3Crect x='23' y='23' width='10' height='10' transform='rotate(45 28 28)'/%3E%3C/g%3E%3C/svg%3E"),
+        linear-gradient(135deg, #ffffff 0%, #f7fbff 54%, #edf5fc 100%);
+      border: 1px solid #cddff1;
+      border-radius: 18px;
+      padding: 30px 32px;
+      display: grid;
+      grid-template-columns: minmax(0, 1.32fr) minmax(290px, 0.94fr);
+      align-items: stretch;
+      gap: 28px;
+      margin-bottom: 16px;
+      box-shadow: 0 14px 38px rgba(15, 41, 66, 0.07), inset 0 1px 0 rgba(255, 255, 255, 0.95);
+    }
+    /* 高訂雙層金線內框（呼應米芝蓮／奢華酒店精裝菜譜封面） */
+    .summary-card.hero-studio::before {
+      content: "";
+      position: absolute;
+      inset: 8px;
+      border: 1px solid rgba(184, 147, 82, 0.24);
+      border-radius: 12px;
+      pointer-events: none;
+    }
+
+    .hero-left-col {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    .hero-eyebrow {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 10.5px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      color: #8f6b2f;
+      text-transform: uppercase;
+    }
+    .hero-eyebrow .orn { color: var(--gold); font-size: 12px; }
+
+    .hero-manifesto {
+      margin: 0;
+      font-family: var(--serif);
+      font-size: 27px;
+      font-weight: 900;
+      line-height: 1.3;
+      letter-spacing: 1.6px;
+      color: var(--navy);
+    }
+    .hero-manifesto-sub {
+      margin: 5px 0 0;
+      font-size: 13px;
+      color: #475569;
+      line-height: 1.6;
+    }
+    .hero-manifesto-sub em {
+      display: block;
+      font-family: Georgia, "Times New Roman", serif;
+      font-style: italic;
+      font-size: 12.5px;
+      color: #0369a1;
+      margin-bottom: 3px;
+      letter-spacing: 0.2px;
+    }
+
+    /* 當前受託食肆名牌（Porcelain Commission Plaque） */
+    .commission-plaque {
+      background: rgba(255, 255, 255, 0.88);
+      border: 1px solid #d5e4f3;
+      border-left: 3.5px solid var(--gold);
+      border-radius: 11px;
+      padding: 12px 15px;
+      box-shadow: 0 3px 10px rgba(15, 41, 66, 0.03);
+    }
+    .cp-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 4px;
+    }
+    .cp-label {
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 1.6px;
+      color: #8f6b2f;
+      text-transform: uppercase;
+    }
+    .cp-tags {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .hero-style-tag {
+      font-size: 11px;
+      font-weight: 800;
+      color: var(--navy);
+      background: #e6f2fc;
+      border: 1px solid #c3dff7;
+      padding: 2px 9px;
+      border-radius: 99px;
+    }
+    .commission-plaque h2 {
+      margin: 0;
+      font-family: var(--serif);
+      font-size: 20px;
+      font-weight: 900;
+      color: var(--navy);
+      letter-spacing: 0.8px;
+    }
+    .commission-plaque .summary-meta {
+      margin: 3px 0 0;
+      font-size: 12.5px;
+      color: #64748b;
+    }
+
+    /* 建築細線數據條（極簡典藏質感） */
+    .hero-kpis {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      border-top: 1px solid rgba(184, 147, 82, 0.26);
+      border-bottom: 1px solid rgba(184, 147, 82, 0.26);
+      padding: 10px 0;
+      margin: 0;
+    }
+    .hero-kpi {
+      background: transparent;
+      border: none;
+      border-right: 1px solid rgba(184, 147, 82, 0.22);
+      border-radius: 0;
+      padding: 2px 12px;
+      box-shadow: none;
+    }
+    .hero-kpi:first-child { padding-left: 2px; }
+    .hero-kpi:last-child { border-right: none; }
+    .hero-kpi strong {
+      display: block;
+      font-family: Georgia, var(--serif);
+      font-size: 17px;
+      font-weight: 900;
+      color: var(--navy);
+      line-height: 1.2;
+      font-variant-numeric: tabular-nums;
+    }
+    .hero-kpi span {
+      font-size: 10.5px;
+      color: #64748b;
+      font-weight: 700;
+      letter-spacing: 0.3px;
+    }
+
+    .hero-cta-row {
+      display: flex;
+      gap: 9px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+    .btn.hero-primary {
+      background: linear-gradient(135deg, #0d253d 0%, #18446c 100%);
+      border: 1px solid #0d253d;
+      color: #fff;
+      padding: 10px 19px;
+      border-radius: 9px;
+      font-size: 13.5px;
+      letter-spacing: 0.4px;
+      box-shadow: 0 7px 18px rgba(11, 31, 51, 0.22), inset 0 1px 0 rgba(217, 192, 142, 0.35);
+    }
+    .btn.hero-primary:hover {
+      background: linear-gradient(135deg, #081829 0%, #123456 100%);
+      transform: translateY(-1px);
+    }
+    .btn.atelier-ghost {
+      background: rgba(255, 255, 255, 0.9);
+      border: 1px solid rgba(184, 147, 82, 0.45);
+      color: var(--navy);
+      padding: 9px 15px;
+      border-radius: 9px;
+    }
+    .btn.atelier-ghost:hover {
+      background: var(--ivory);
+      border-color: var(--gold);
+    }
+
+    /* Hero 右側：高訂餐牌實體陳列盒（Menu Folio Proof） */
+    .hero-preview-card {
+      position: relative;
+      z-index: 1;
+      background: var(--ivory);
+      border: 1px solid rgba(184, 147, 82, 0.45);
+      border-radius: 14px;
+      padding: 15px 15px 13px;
+      box-shadow: 0 16px 36px rgba(15, 41, 66, 0.12), inset 0 0 0 4px #ffffff;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+    }
+    .hero-preview-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--gold);
+      box-shadow: 0 20px 42px rgba(15, 41, 66, 0.16), inset 0 0 0 4px #ffffff;
+    }
+    .hp-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 8px;
+      margin-bottom: 10px;
+      border-bottom: 1px solid rgba(184, 147, 82, 0.26);
+      gap: 6px;
+    }
+    .hp-folio-title {
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 1.8px;
+      color: #8f6b2f;
+      text-transform: uppercase;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+    .hp-open-tag {
+      font-size: 10.5px;
+      font-weight: 800;
+      color: var(--navy);
+      background: #e6f2fc;
+      border: 1px solid #c3dff7;
+      padding: 2px 9px;
+      border-radius: 99px;
+    }
+    .hp-mosaic {
+      display: grid;
+      grid-template-columns: 1.38fr 1fr;
+      grid-template-rows: 74px 74px;
+      gap: 7px;
+      margin-bottom: 11px;
+    }
+    .hp-tile {
+      border-radius: 8px;
+      overflow: hidden;
+      position: relative;
+      background: linear-gradient(135deg, #e0f2fe 0%, #f1f5f9 100%);
+      border: 1px solid rgba(184, 147, 82, 0.25);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--navy);
+      font-size: 12px;
+      font-weight: 800;
+    }
+    .hp-tile.main { grid-row: 1 / span 2; }
+    .hp-tile img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .hp-tile-lbl {
+      position: absolute;
+      left: 6px;
+      bottom: 6px;
+      background: rgba(11, 31, 51, 0.80);
+      color: #fbf7ee;
+      border: 1px solid rgba(217, 192, 142, 0.42);
+      font-family: var(--serif);
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      padding: 2px 7px;
+      border-radius: 4px;
+      max-width: calc(100% - 12px);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      backdrop-filter: blur(4px);
+    }
+    .hp-mini-list {
+      border-top: 1px solid rgba(184, 147, 82, 0.26);
+      padding-top: 9px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .hp-mini-row {
+      display: flex;
+      align-items: baseline;
+      gap: 6px;
+      font-size: 12px;
+      color: var(--ink-body);
+    }
+    .hp-mini-row b {
+      font-family: var(--serif);
+      color: var(--navy);
+      font-weight: 900;
+      white-space: nowrap;
+    }
+    .hp-mini-row span.en {
+      color: #64748b;
+      font-size: 10.5px;
+      font-style: italic;
+      font-family: Georgia, serif;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      max-width: 125px;
+    }
+    .hp-mini-row i.hp-leader {
+      flex: 1;
+      border-bottom: 1px dotted rgba(184, 147, 82, 0.55);
+      min-width: 14px;
+    }
+    .hp-mini-row span.pr {
+      font-family: Georgia, serif;
+      font-weight: 800;
+      color: #8f6b2f;
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+    .hp-folio-foot {
+      margin-top: 9px;
+      padding-top: 7px;
+      border-top: 1px dashed rgba(184, 147, 82, 0.28);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 10px;
+      letter-spacing: 1.2px;
+      color: #8f6b2f;
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+
+    /* 首頁一鍵香港場景美學切換帶 */
+    .scene-strip {
+      background: rgba(255, 255, 255, 0.94);
+      border: 1px solid #d5e4f3;
+      border-radius: 14px;
+      padding: 11px 16px;
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      box-shadow: var(--shadow-sm);
+    }
+    .scene-strip-label {
+      font-family: var(--serif);
+      font-size: 12.5px;
+      font-weight: 800;
+      color: var(--navy);
+      padding-right: 6px;
+      white-space: nowrap;
+      letter-spacing: 0.5px;
+    }
+    .scene-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      border: 1px solid #dbe5f0;
+      background: #f9fcff;
+      color: #334155;
+      padding: 5px 12px;
+      border-radius: 99px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: 0.16s;
+    }
+    .scene-pill:hover {
+      border-color: var(--gold);
+      background: var(--ivory);
+      color: var(--navy);
+    }
+    .scene-pill.active {
+      background: linear-gradient(135deg, #0d253d 0%, #163d61 100%);
+      color: #fdfbf7;
+      border-color: #0d253d;
+      box-shadow: 0 3px 10px rgba(15, 41, 66, 0.18), inset 0 0 0 1px rgba(217, 192, 142, 0.35);
+    }
+    .scene-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      flex-shrink: 0;
+      box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.14);
+    }
+    .scene-pill.active .scene-dot {
+      box-shadow: 0 0 0 1.5px rgba(217, 192, 142, 0.85);
+    }
+
+    /* 分組式輕量工具列 */
+    .actions.actions-bar {
+      background: #ffffff;
+      border: 1px solid #d5e4f3;
+      border-radius: 13px;
+      padding: 10px 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
+      box-shadow: var(--shadow-sm);
+    }
+    .actions-group {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+    .actions-divider {
+      width: 1px;
+      height: 22px;
+      background: rgba(184, 147, 82, 0.3);
+      margin: 0 3px;
+    }
+
+    /* 菜品卡片與面板高訂微質感 */
+    .panel {
+      border-color: #d5e4f3;
+      border-radius: 14px;
+    }
+    .panel h3 {
+      font-family: var(--serif);
+      letter-spacing: 0.6px;
+    }
+    .dish-card {
+      border-radius: 12px;
+      padding: 13px;
+      border: 1px solid #e1ebf5;
+      box-shadow: 0 1px 3px rgba(15, 41, 66, 0.03);
+      transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+    }
+    .dish-card:hover {
+      transform: translateY(-2px);
+      border-color: rgba(184, 147, 82, 0.65);
+      box-shadow: 0 10px 22px rgba(15, 41, 66, 0.07);
+    }
+    .dc-zh {
+      font-family: var(--serif);
+      font-size: 16px;
+      letter-spacing: 0.4px;
+    }
+    .dc-thumb {
+      width: 64px;
+      height: 64px;
+      border-radius: 10px;
+      border: 1px solid #dbe5f0;
+    }
+    .dc-price-input {
+      background: #f3f9fe;
+      border-color: #c2dff7;
+      border-radius: 7px;
+      font-family: Georgia, serif;
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* 顧客掃碼端頭部：深海軍藍 × 淡香檳金雙線呼應 */
+    .guest-header {
+      position: relative;
+      background:
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='52' height='52' viewBox='0 0 52 52'%3E%3Cg fill='none' stroke='%23d9c08e' stroke-opacity='0.11' stroke-width='0.9'%3E%3Cpath d='M26 3L49 26L26 49L3 26Z'/%3E%3Ccircle cx='26' cy='26' r='3.5'/%3E%3C/g%3E%3C/svg%3E"),
+        linear-gradient(135deg, #0d253d 0%, #19456d 100%);
+      border: 1px solid rgba(217, 192, 142, 0.4);
+    }
+    .guest-header h2 {
+      font-family: var(--serif);
+      letter-spacing: 1px;
+    }
+    .guest-atelier-kicker {
+      font-size: 9.5px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      color: #d9c08e;
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+
+    @media (max-width: 900px) {
+      .brand-vrule, .brand-thesis-col { display: none; }
+      .summary-card.hero-studio {
+        grid-template-columns: 1fr;
+        padding: 20px 18px;
+        gap: 18px;
+      }
+      .hero-manifesto { font-size: 22px; }
+      .hero-kpis { grid-template-columns: repeat(2, 1fr); gap: 8px 0; }
+      .hero-kpi:nth-child(2) { border-right: none; }
+      .atelier-ribbon { padding: 6px 14px; font-size: 9.5px; }
+      .topbar-main { padding: 11px 14px; }
+      .actions-divider { display: none; }
+    }
+
     @page { size: A4 portrait; margin: 0; }
     @media print {
       * { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
@@ -1537,28 +2294,195 @@
         margin-top: 8mm !important;
       }
     }
+
+    /* ==================== V6.3 專業排印、印前安全邊距、裁切角線與介面精煉 ==================== */
+    :root {
+      /* 優先思源宋體與蘋果宋體，Windows 無網時優雅回退微軟正黑，徹底杜絕新細明體假粗體鋸齒 */
+      --serif: "Noto Serif TC", "Songti TC", "STSong", "PingFang HK", "Microsoft JhengHei", Georgia, "Times New Roman", serif;
+    }
+
+    /* 統一單色線條 SVG 圖標規格（與主紋章筆寬呼應） */
+    .ui-ico {
+      width: 15px;
+      height: 15px;
+      flex-shrink: 0;
+      display: inline-block;
+      vertical-align: -2px;
+    }
+    .btn.sm .ui-ico { width: 13.5px; height: 13.5px; }
+    .fab .ui-ico { width: 16px; height: 16px; }
+
+    /* 頂部深藍眉條改為非吸頂頁首落款；吸頂頁眉僅保留單層高訂導航，釋放 35%+ 首屏可視高度 */
+    body.qr-guest-only .atelier-ribbon { display: none; }
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 45;
+    }
+    .topbar-main {
+      padding: 10px 24px;
+    }
+
+    /* 襯線標題字重收斂至克制雕塑感 700 + 全站數字等寬對齊 */
+    .brand-primary-col h1 { font-weight: 700; letter-spacing: 3.2px; }
+    .hero-manifesto { font-weight: 700; font-size: 26px; letter-spacing: 1.5px; }
+    .commission-plaque h2 { font-weight: 700; }
+    .guest-header h2 { font-weight: 700; }
+    .panel h3 { font-weight: 700; }
+    .dc-zh { font-weight: 700; }
+    .r-price, .gc-price, .dc-price-input, .g-p, .ch-prices, .ft-price-tag, .sticker, .dt-price {
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* 手機端顧客掃碼頁加大底部安全留白，徹底杜絕右下角 FAB 遮擋最後一張卡片按鈕 */
+    .guest-scanner {
+      padding-bottom: 116px;
+    }
+
+    /* 印刷工作室工具列精簡為兩層，新增場景下拉選單 */
+    .ps-toolbar {
+      gap: 8px;
+      padding: 10px 15px;
+    }
+    .ps-select {
+      border: 1px solid #c3dff7;
+      background: #f3f9fe;
+      color: var(--navy);
+      padding: 5px 10px;
+      border-radius: 7px;
+      font-size: 12px;
+      font-weight: 700;
+      font-family: inherit;
+      cursor: pointer;
+    }
+    .ps-select:focus { outline: none; border-color: var(--navy); }
+
+    /* P1 實體印前安全邊距（4.5mm 物理白邊安全區）：防止雷射/噴墨印表機邊緣截偏外框 */
+    .menu-paper {
+      border-style: solid !important;
+      border-width: 4.5mm !important;
+      border-color: #ffffff !important;
+    }
+    .menu-paper.style-heritage { box-shadow: 0 16px 40px rgba(0,0,0,0.35), inset 0 0 0 7px #234634; padding: 13mm; }
+    .menu-paper.style-cafe     { box-shadow: 0 16px 40px rgba(0,0,0,0.35), inset 0 12px 0 0 #2d5a43; padding: 14mm 12.5mm 12mm; }
+    .menu-paper.style-dimsum   { box-shadow: 0 16px 40px rgba(0,0,0,0.35), inset 0 0 0 5px #b91c1c; padding: 12mm; }
+    .menu-paper.style-seafood  { box-shadow: 0 16px 40px rgba(0,0,0,0.35), inset 0 0 0 7px #d97706; padding: 13mm; }
+    .menu-paper.style-chain    { box-shadow: 0 16px 40px rgba(0,0,0,0.35), inset 0 0 0 5px #f59e0b; padding: 12mm; }
+    .menu-paper.style-goldcard { box-shadow: 0 16px 40px rgba(0,0,0,0.35), inset 0 0 0 3px #eab308; padding: 13.5mm; }
+    .menu-paper.style-featured { box-shadow: 0 16px 40px rgba(0,0,0,0.35), inset 0 0 0 5px #7c2d12; padding: 12mm; }
+    .menu-paper.eco-print      { box-shadow: 0 16px 40px rgba(0,0,0,0.35), inset 0 0 0 2px #1f2937 !important; }
+
+    /* A5 桌卡專用印刷裁切角線（勾選「A4印裁切線」時於紙張四角顯示專業 L 形角線） */
+    .crop-marks-layer { display: none; pointer-events: none; }
+    .menu-paper.fmt-tent.show-crop-marks .crop-marks-layer { display: block; }
+    .crop-mark {
+      position: absolute;
+      width: 6mm;
+      height: 6mm;
+      pointer-events: none;
+    }
+    .crop-mark.tl { top: -6.5mm; left: -6.5mm; border-right: 0.35mm solid #334155; border-bottom: 0.35mm solid #334155; }
+    .crop-mark.tr { top: -6.5mm; right: -6.5mm; border-left: 0.35mm solid #334155; border-bottom: 0.35mm solid #334155; }
+    .crop-mark.bl { bottom: -6.5mm; left: -6.5mm; border-right: 0.35mm solid #334155; border-top: 0.35mm solid #334155; }
+    .crop-mark.br { bottom: -6.5mm; right: -6.5mm; border-left: 0.35mm solid #334155; border-top: 0.35mm solid #334155; }
+
+    /* 點心落單紙專屬緊湊核選質感 */
+    .menu-paper.fmt-order.style-dimsum .ds-check {
+      background: #fffdf9;
+      box-shadow: inset 0 1px 2px rgba(185, 28, 28, 0.12);
+    }
+
+    @media print {
+      .atelier-ribbon { display: none !important; }
+      .menu-paper.style-heritage { box-shadow: inset 0 0 0 7px #234634 !important; }
+      .menu-paper.style-cafe     { box-shadow: inset 0 12px 0 0 #2d5a43 !important; }
+      .menu-paper.style-dimsum   { box-shadow: inset 0 0 0 5px #b91c1c !important; }
+      .menu-paper.style-seafood  { box-shadow: inset 0 0 0 7px #d97706 !important; }
+      .menu-paper.style-chain    { box-shadow: inset 0 0 0 5px #f59e0b !important; }
+      .menu-paper.style-goldcard { box-shadow: inset 0 0 0 3px #eab308 !important; }
+      .menu-paper.style-featured { box-shadow: inset 0 0 0 5px #7c2d12 !important; }
+      .menu-paper.eco-print      { box-shadow: inset 0 0 0 2px #1f2937 !important; }
+      .menu-paper.fmt-tent {
+        width: 148mm !important;
+        min-height: 209mm !important;
+        margin: 0 auto !important;
+      }
+      .menu-paper.fmt-tent.show-crop-marks {
+        margin-top: 14mm !important;
+      }
+    }
+
   </style>
 </head>
 <body data-mode="owner">
 
   <!-- ==================== 頂部導航（極簡三標籤工作模式） ==================== -->
-  <header class="topbar">
-    <div class="brand">
+    <div class="atelier-ribbon">
+    <div class="atelier-ribbon-inner">
       <div>
-        <h1>Taste &amp; Tale 餐牌工坊 <span class="ver-pill">V5.9</span></h1>
-        <p class="sub">加菜 · 改價 · 校對 · 印刷導出 · 掃碼講解</p>
+        <span>HONG KONG · EST. 2026</span>
+        <span class="rb-sep">✦</span>
+        <span>CULINARY TRANSLATION &amp; BESPOKE MENU HOUSE</span>
       </div>
+      <div class="rb-right">330 CURATED CANTONESE ENTRIES · PRINT &amp; DIGITAL CONCIERGE</div>
     </div>
+  </div>
 
-    <div class="topbar-right">
-      <nav class="tabs" aria-label="工作模式切換">
-        <button type="button" class="tab active" data-mode="owner" onclick="switchMode('owner')">老闆工作台</button>
-        <button type="button" class="tab" data-mode="guest" onclick="switchMode('guest')">顧客掃碼端</button>
-        <button type="button" class="tab" data-mode="commercial" onclick="switchMode('commercial')">商業定制</button>
-      </nav>
-      <div class="script-switch" id="scriptSwitch" title="切換餐牌與詞庫繁簡體（默認香港繁體）">
-        <button type="button" class="active" onclick="setScriptMode('hk')">繁體</button>
-        <button type="button" onclick="setScriptMode('sc')">简体</button>
+  <header class="topbar">
+    <div class="topbar-main">
+      <div class="brand">
+        <div class="brand-emblem" aria-hidden="true" title="茵夢 · 味典｜骨瓷金箸美饌紋章">
+          <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- 高訂骨瓷雙圈金邊餐盤框 -->
+            <circle cx="24" cy="24" r="20.5" stroke="#D9C08E" stroke-width="1.25"/>
+            <circle cx="24" cy="24" r="17.2" stroke="rgba(217,192,142,0.36)" stroke-width="0.75" stroke-dasharray="1.8 2.2"/>
+            <!-- 四向星芒鉚點 -->
+            <circle cx="24" cy="3.5" r="1.2" fill="#D9C08E"/>
+            <circle cx="24" cy="44.5" r="1.2" fill="#D9C08E"/>
+            <circle cx="3.5" cy="24" r="1.2" fill="#D9C08E"/>
+            <circle cx="44.5" cy="24" r="1.2" fill="#D9C08E"/>
+            <!-- 嫋嫋炊煙 / 鑊氣弧線（柔淺藍與香檳金交織） -->
+            <path d="M18.6 22C17.8 19.6 20 18.2 19 15.8" stroke="#7DD3FC" stroke-width="1.35" stroke-linecap="round"/>
+            <path d="M24 21.2C23 18.3 25.5 16.5 24.2 13.4" stroke="#F3DFB4" stroke-width="1.45" stroke-linecap="round"/>
+            <path d="M29.4 22C28.6 19.8 30.6 18.4 29.7 16.2" stroke="#7DD3FC" stroke-width="1.35" stroke-linecap="round"/>
+            <!-- 頂部星芒（米芝蓮美饌與夢之微光） -->
+            <path d="M24 8.2L24.8 10L26.6 10.8L24.8 11.6L24 13.4L23.2 11.6L21.4 10.8L23.2 10L24 8.2Z" fill="#D9C08E"/>
+            <!-- 纖細香檳金雙箸（斜倚瓷碗） -->
+            <path d="M14.2 24.4L36.2 15.4" stroke="#E7CF9F" stroke-width="1.45" stroke-linecap="round"/>
+            <path d="M15.8 25.4L37.4 18.8" stroke="#C9A561" stroke-width="1.35" stroke-linecap="round"/>
+            <!-- 廣府骨瓷品鑑碗 + 青花釉細線 -->
+            <path d="M11.8 25.6H36.2C35.6 32.3 30.8 36 24 36C17.2 36 12.4 32.3 11.8 25.6Z" fill="#FFFFFF"/>
+            <path d="M13.6 28.1H34.4" stroke="#7DD3FC" stroke-width="1.25" stroke-linecap="round"/>
+            <path d="M18.8 36H29.2L28.4 38.2H19.6L18.8 36Z" fill="#D9C08E"/>
+          </svg>
+        </div>
+        <div class="brand-lockup">
+          <div class="brand-primary-col">
+            <h1><span data-i18n="brandTitle">茵夢 · 味典</span> <span class="ver-pill">ATELIER 6.3</span></h1>
+            <div class="brand-en-sig">YINMENG CULINARY ATELIER</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="topbar-right">
+        <nav class="tabs" aria-label="工作模式切換">
+          <button type="button" class="tab active" data-mode="owner" onclick="switchMode('owner')">
+            <span data-i18n="tabOwner">老闆工作台</span>
+            <span class="tab-sub">Atelier</span>
+          </button>
+          <button type="button" class="tab" data-mode="guest" onclick="switchMode('guest')">
+            <span data-i18n="tabGuest">顧客掃碼端</span>
+            <span class="tab-sub">Concierge</span>
+          </button>
+          <button type="button" class="tab" data-mode="commercial" onclick="switchMode('commercial')">
+            <span data-i18n="tabCommercial">商業定制</span>
+            <span class="tab-sub">Bespoke</span>
+          </button>
+        </nav>
+        <div class="script-switch" id="scriptSwitch" title="切換餐牌、店訊與介面繁簡體（默認香港繁體）">
+          <button type="button" class="active" onclick="setScriptMode('hk')">繁體</button>
+          <button type="button" onclick="setScriptMode('sc')">简体</button>
+        </div>
       </div>
     </div>
   </header>
@@ -1568,19 +2492,74 @@
     <section id="owner-view" class="view active">
       <section class="owner-dashboard">
 
-        <!-- 店舖摘要卡 -->
-        <div class="summary-card">
-          <div class="summary-left">
-            <h2 id="shopName">大小姐冰室 · 下午茶</h2>
-            <p class="summary-meta">
-              <span id="shopMeta">0 道菜 · 0 道待校對</span>
-              <span class="status-dot" id="autosavePill">✓ 已自動暫存</span>
-            </p>
+        <!-- 首頁高訂文化宣言與實時餐牌陳列主視覺卡 -->
+        <div class="summary-card hero-studio">
+          <div class="hero-left-col">
+            <div>
+              <div class="hero-eyebrow">
+                <span class="orn">✦</span>
+                <span>YINMENG ATELIER · GASTRONOMIC LOCALIZATION &amp; PRINT HOUSE</span>
+              </div>
+              <h2 class="hero-manifesto" data-i18n="heroTitle">以譯載道 · 讓香港飲食文化走向世界</h2>
+              <p class="hero-manifesto-sub">
+                <em>Translating Cantonese Heritage into Timeless Hospitality</em>
+                <span data-i18n="heroSub">以標準三語創譯、粵拼語音與印刷級典藏排版，讓每一張在地餐牌都成為款待世界旅人的文化名片。</span>
+              </p>
+            </div>
+
+            <div class="commission-plaque">
+              <div class="cp-top">
+                <span class="cp-label">CURRENT COMMISSION · 當前受託食肆</span>
+                <div class="cp-tags">
+                  <span class="hero-style-tag" id="heroStyleTag">新派冰室 · A4主餐牌</span>
+                  <span class="status-dot" id="autosavePill">✓ 已自動暫存</span>
+                </div>
+              </div>
+              <h2 id="shopName">大小姐冰室 · 下午茶</h2>
+              <p class="summary-meta"><span id="shopMeta">0 道菜 · 0 道待校對</span></p>
+            </div>
+
+            <div class="hero-kpis">
+              <div class="hero-kpi"><strong id="kpiDishCnt">0 道</strong><span>當前餐牌菜式</span></div>
+              <div class="hero-kpi"><strong id="kpiVerifiedCnt">100%</strong><span>三語審校核實</span></div>
+              <div class="hero-kpi"><strong id="kpiPhotoCnt">0 / 0</strong><span>實拍典藏覆蓋</span></div>
+              <div class="hero-kpi"><strong>330 道</strong><span>港味詞庫典藏</span></div>
+            </div>
+
+            <div class="hero-cta-row">
+              <button type="button" class="btn hero-primary" onclick="openPrintStudio()"><svg class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg> <span data-i18n="btnPrintStudio">進入印刷排版工作室</span></button>
+              <button type="button" class="btn atelier-ghost" id="toggleShopSettingsBtn" onclick="toggleShopSettings()"><svg class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/></svg> <span data-i18n="btnShopSettings">店舖資料設置</span></button>
+              <button type="button" class="btn sky" id="guestPreviewBtn" onclick="switchMode('guest')"><svg class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg> <span data-i18n="btnGuestPreview">預覽顧客導覽 →</span></button>
+            </div>
           </div>
-          <div class="summary-right">
-            <button type="button" class="btn" id="toggleShopSettingsBtn" onclick="toggleShopSettings()">⚙️ 店舖資料與範本</button>
-            <button type="button" class="btn primary" onclick="openPrintStudio()">🖨️ 餐牌排版與 PDF 預覽</button>
+
+          <div class="hero-preview-card" onclick="openPrintStudio()" title="點擊直接進入印刷級餐牌排版工作室">
+            <div>
+              <div class="hp-bar">
+                <span class="hp-folio-title"><svg class="cloche-ico" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><circle cx="12" cy="5.5" r="1.6" stroke="currentColor" stroke-width="1.5"/><path d="M4.5 16.5C4.5 11.8 7.9 8.2 12 8.2C16.1 8.2 19.5 11.8 19.5 16.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M2.5 16.8H21.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M7.5 19.6H16.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" opacity="0.65"/></svg> MENU FOLIO · 實時版面縮影</span>
+                <span class="hp-open-tag">進入排版 ↗</span>
+              </div>
+              <div class="hp-mosaic" id="heroPhotoMosaic"></div>
+              <div class="hp-mini-list" id="heroMiniList"></div>
+            </div>
+            <div class="hp-folio-foot">
+              <span>YINMENG · BESPOKE EDITION</span>
+              <span>A4 / A5 / QR READY</span>
+            </div>
           </div>
+        </div>
+
+        <!-- 首頁一鍵切換 8 大香港餐飲美學場景條 -->
+        <div class="scene-strip" aria-label="一鍵切換香港餐廳演示場景">
+          <span class="scene-strip-label">✦ 策展場景範本：</span>
+          <button type="button" class="scene-pill active" data-preset="chachaan" onclick="applyPreset('chachaan')"><span class="scene-dot" style="background:#2d5a43;"></span>冰室下午茶</button>
+          <button type="button" class="scene-pill" data-preset="street" onclick="applyPreset('street')"><span class="scene-dot" style="background:#d97706;"></span>街頭小食街</button>
+          <button type="button" class="scene-pill" data-preset="drinks" onclick="applyPreset('drinks')"><span class="scene-dot" style="background:#eab308;"></span>黑金水吧</button>
+          <button type="button" class="scene-pill" data-preset="seasonal" onclick="applyPreset('seasonal')"><span class="scene-dot" style="background:#9a3412;"></span>主廚限定大圖</button>
+          <button type="button" class="scene-pill" data-preset="siumei" onclick="applyPreset('siumei')"><span class="scene-dot" style="background:#234634;"></span>老字號燒臘</button>
+          <button type="button" class="scene-pill" data-preset="breakfast" onclick="applyPreset('breakfast')"><span class="scene-dot" style="background:#0369a1;"></span>茶記早餐</button>
+          <button type="button" class="scene-pill" data-preset="dimsum" onclick="applyPreset('dimsum')"><span class="scene-dot" style="background:#b91c1c;"></span>茶樓點心紙</button>
+          <button type="button" class="scene-pill" data-preset="seafood" onclick="applyPreset('seafood')"><span class="scene-dot" style="background:#0f2537;"></span>海鮮大排檔</button>
         </div>
 
         <!-- 可折疊的店舖設置與 7 大香港餐廳範本抽屜 -->
@@ -1603,7 +2582,9 @@
           <div class="form-grid">
             <div class="form-field"><label>店名 Shop Name</label><input id="fShop" value="大小姐冰室 · 下午茶" oninput="onShopFieldChanged()" /></div>
             <div class="form-field"><label>電話 Phone</label><input id="fPhone" value="2781 6620" oninput="onShopFieldChanged()" /></div>
-            <div class="form-field full"><label>地址 Address</label><input id="fAddr" value="香港灣仔軒尼詩道 210 號地下" oninput="onShopFieldChanged()" /></div>
+            <div class="form-field full"><label>地址 Address（中文）</label><input id="fAddr" value="香港灣仔軒尼詩道 210 號地下" oninput="onShopFieldChanged()" /></div>
+            <div class="form-field"><label>英文店名 English Shop Name（顧客英文端顯示）</label><input id="fShopEn" value="Missy Bing Sutt · Afternoon Tea" placeholder="e.g. Missy Bing Sutt" oninput="onShopFieldChanged()" /></div>
+            <div class="form-field"><label>英文地址 English Address（選填）</label><input id="fAddrEn" value="G/F, 210 Hennessy Rd, Wan Chai, Hong Kong" placeholder="e.g. Wan Chai, Hong Kong" oninput="onShopFieldChanged()" /></div>
             <div class="form-field"><label>供應時段 / 餐牌名稱</label><input id="fHours" value="下午茶 14:15 - 18:00" oninput="onShopFieldChanged()" /></div>
             <div class="form-field"><label>頂部促銷角標（留空隱藏）</label><input id="fPromo" value="AFTERNOON TEA 精選" oninput="onShopFieldChanged()" /></div>
             <div class="form-field full"><label>副標題 / 店舖特色</label><input id="fSub" value="香脆即炸雞髀 · 懷舊茶記風味" oninput="onShopFieldChanged()" /></div>
@@ -1613,23 +2594,27 @@
           </div>
         </section>
 
-        <!-- 快速操作欄 -->
-        <div class="actions">
-          <button type="button" class="btn primary" id="addDishBtn" onclick="openAddPicker()">＋ 添加菜品</button>
-          <button type="button" class="btn sky" id="proofreadBtn" onclick="toggleProofreadPanel()">校對中心 <span class="badge-cnt ok" id="prBadge">0 待核</span></button>
-          <button type="button" class="btn" onclick="openCorpusDialog()">📚 330 道核實詞庫</button>
-          <button type="button" class="btn" onclick="openDraftDialog()">📁 版本庫 (<span id="draftCountBadge">0</span>)</button>
-          <button type="button" class="btn" id="exportBtn" onclick="exportMenuJSON()">匯出 JSON</button>
-          <button type="button" class="btn" onclick="exportProofreadCSV()">匯出 CSV</button>
-          <label class="btn file-label">
-            匯入檔 (.json / .csv)
-            <input type="file" id="importFile" accept=".json,.csv" hidden onchange="importMenuFile(event)" />
-          </label>
-          <label class="btn file-label" title="一次選多張菜圖，按檔名（如 叉燒.jpg）自動匹配">
-            📷 批量配菜圖
-            <input type="file" accept="image/*" multiple hidden onchange="handleBatchPhotos(event)" />
-          </label>
-          <button type="button" class="btn" id="guestPreviewBtn" onclick="switchMode('guest')">預覽顧客端 →</button>
+        <!-- 分組式工作台工具列 -->
+        <div class="actions actions-bar">
+          <div class="actions-group">
+            <button type="button" class="btn primary" id="addDishBtn" onclick="openAddPicker()"><svg class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg> <span data-i18n="btnAddDish">添加菜品</span></button>
+            <button type="button" class="btn sky" id="proofreadBtn" onclick="toggleProofreadPanel()"><svg class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg> <span data-i18n="btnProofread">校對中心</span> <span class="badge-cnt ok" id="prBadge">0 待核</span></button>
+            <button type="button" class="btn" onclick="openCorpusDialog()"><svg class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg> <span data-i18n="btnCorpus">330 道核實詞庫</span></button>
+          </div>
+          <div class="actions-group">
+            <button type="button" class="btn sm" onclick="openDraftDialog()"><svg class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg> <span data-i18n="btnDrafts">版本庫</span> (<span id="draftCountBadge">0</span>)</button>
+            <label class="btn sm file-label" title="一次選多張菜圖，按檔名（如 叉燒.jpg）自動匹配">
+              <svg class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg> <span data-i18n="btnBatchPhotos">批量配菜圖</span>
+              <input type="file" accept="image/*" multiple hidden onchange="handleBatchPhotos(event)" />
+            </label>
+            <span class="actions-divider" aria-hidden="true"></span>
+            <button type="button" class="btn sm" id="exportBtn" onclick="exportMenuJSON()"><svg class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg> <span data-i18n="btnExportJson">匯出 JSON</span></button>
+            <button type="button" class="btn sm" onclick="exportProofreadCSV()"><svg class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg> <span data-i18n="btnExportCsv">匯出 CSV</span></button>
+            <label class="btn sm file-label">
+              <svg class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg> <span data-i18n="btnImport">匯入檔 (.json / .csv)</span>
+              <input type="file" id="importFile" accept=".json,.csv" hidden onchange="importMenuFile(event)" />
+            </label>
+          </div>
         </div>
 
         <!-- 校對中心面板（按需展開） -->
@@ -1648,7 +2633,7 @@
         <section class="panel">
           <div class="panel-head">
             <div>
-              <h3>當前菜單</h3>
+              <h3 data-i18n="curMenuTitle">當前菜單</h3>
               <p class="muted">直接修改右側價格立即同步；用 ↑ / ↓ 調整排序（前 2 道菜在冰室版式顯示為大圖主打位）</p>
             </div>
             <span class="muted" id="ownerFilterHint"></span>
@@ -1665,6 +2650,7 @@
         <header class="guest-header">
           <div class="guest-header-top">
             <div>
+              <div class="guest-atelier-kicker"><svg class="cloche-ico" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><circle cx="12" cy="5.5" r="1.6" stroke="currentColor" stroke-width="1.5"/><path d="M4.5 16.5C4.5 11.8 7.9 8.2 12 8.2C16.1 8.2 19.5 11.8 19.5 16.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M2.5 16.8H21.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M7.5 19.6H16.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" opacity="0.65"/></svg> <span>茵夢 · 味典 · YINMENG CULINARY CONCIERGE</span></div>
               <h2 id="guestShopName">大小姐冰室 · 下午茶</h2>
               <p id="guestShopMeta">香港灣仔軒尼詩道 210 號地下 · 下午茶 14:15 - 18:00</p>
             </div>
@@ -1696,7 +2682,7 @@
         </p>
 
         <button type="button" class="fab" id="openOrderBtn" onclick="openOrderDialog()">
-          <span id="fabLabel">🗣️ 給店員看</span>
+          <svg class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg> <span id="fabLabel">給店員看</span>
           <span class="fab-badge" id="fabCount">0</span>
         </button>
       </section>
@@ -1708,7 +2694,7 @@
         <div class="panel" style="margin-bottom:14px;">
           <h3>免費自助 vs. 商業增值服務定位</h3>
           <p class="muted" style="font-size:13px;line-height:1.65;">
-            Taste &amp; Tale 核心自助餐牌製作與 330 道中英粵詞庫免費開放給香港中小食肆使用。針對擁有品牌裝修風格、需要印製專屬 Logo 菜譜或有大量庫外獨創招牌菜需要人工創譯（Transcreation）的餐廳，下方提供透明港幣報價與一對一來稿定制通道。
+            「茵夢 · 味典 | YINMENG ATELIER」核心自助餐牌製作與 330 道中英粵詞庫免費開放給香港中小食肆使用。針對擁有品牌裝修風格、需要印製專屬 Logo 菜譜或有大量庫外獨創招牌菜需要人工創譯（Transcreation）的餐廳，下方提供透明港幣報價與一對一來稿定制通道。
           </p>
         </div>
 
@@ -1825,7 +2811,16 @@
       <div class="ps-row">
         <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
           <button type="button" class="btn primary sm" onclick="closePrintStudio()">← 返回工作台</button>
-          <strong style="font-size:14px;color:var(--navy);">印刷級餐牌排版工作室</strong>
+          <select id="psPresetSelect" class="ps-select" onchange="applyPreset(this.value)" title="快速切換 8 大香港餐飲場景範本">
+            <option value="siumei">場景：老字號燒臘檔 (16道)</option>
+            <option value="breakfast">場景：茶記早餐 (14道)</option>
+            <option value="chachaan" selected>場景：冰室下午茶 (14道)</option>
+            <option value="dimsum">場景：茶樓點心紙 (18道)</option>
+            <option value="seafood">場景：海鮮大排檔 (14道)</option>
+            <option value="street">場景：街頭小食街 (9道)</option>
+            <option value="drinks">場景：黑金水吧糖水 (10道)</option>
+            <option value="seasonal">場景：★ 主廚限定大圖 (4道)</option>
+          </select>
           <span id="pageFitPill" class="fit-pill ok" onclick="autoFixPageFit()" title="實時檢測目前菜品數量是否能完美裝入單頁印刷紙張">✓ 單頁剛好</span>
           <span id="qrCapPill" class="qr-cap-pill qr-cap-ok">QR 暢通</span>
         </div>
@@ -1839,13 +2834,16 @@
           <label style="font-size:12px;font-weight:700;color:var(--ink-body);display:inline-flex;align-items:center;gap:4px;cursor:pointer;padding:4px 8px;background:#f8fafc;border:1px solid var(--line);border-radius:6px;">
             <input type="checkbox" id="ecoPrintCheck" onchange="toggleEcoPrint(this.checked)" /> 省墨白底
           </label>
-          <button type="button" class="btn sm" onclick="copyShareLink()">🔗 複製掃碼連結</button>
-          <button type="button" class="btn sky sm" onclick="closePrintStudio();switchMode('guest')">📱 切換顧客端</button>
-          <button type="button" class="btn primary sm" onclick="window.print()">🖨️ 導出印刷級 PDF</button>
+          <label id="cropMarksWrap" style="font-size:12px;font-weight:700;color:var(--sky-text);display:none;align-items:center;gap:4px;cursor:pointer;padding:4px 8px;background:#f0f9ff;border:1px solid var(--sky-border);border-radius:6px;" title="以 A4 紙置中輸出 A5 桌卡並附四個印刷裁切角線，方便影印店或店內剪裁">
+            <input type="checkbox" id="cropMarksCheck" onchange="toggleCropMarks(this.checked)" /> A4印裁切線
+          </label>
+          <button type="button" class="btn sm" onclick="copyShareLink()"><svg class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg> 複製掃碼連結</button>
+          <button type="button" class="btn sky sm" onclick="closePrintStudio();switchMode('guest')"><svg class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg> 顧客端</button>
+          <button type="button" class="btn primary sm" onclick="window.print()"><svg class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg> 導出印刷 PDF</button>
         </div>
       </div>
 
-      <div class="ps-row" style="border-top:1px solid #eef2f7;padding-top:8px;">
+      <div class="ps-row" style="border-top:1px solid #eef2f7;padding-top:7px;">
         <div class="ps-pills" id="psFormatPills">
           <span style="font-size:11.5px;font-weight:800;color:var(--muted);">載體：</span>
           <button type="button" class="ps-pill active" data-fmt="a4" onclick="changeFormat('a4')">A4 主餐牌</button>
@@ -1867,20 +2865,6 @@
           <button type="button" class="ps-pill active" data-lang="bi" onclick="changeLang('bi')">中英雙語</button>
           <button type="button" class="ps-pill" data-lang="zh" onclick="changeLang('zh')">僅中文</button>
           <button type="button" class="ps-pill" data-lang="en" onclick="changeLang('en')">僅英文</button>
-        </div>
-      </div>
-
-      <div class="ps-row" style="border-top:1px dashed #dbe5f0;padding-top:7px;">
-        <div class="ps-pills" id="psPresetPills">
-          <span style="font-size:11.5px;font-weight:800;color:var(--sky-text);">🎬 一鍵切換演示場景：</span>
-          <button type="button" class="ps-pill" data-preset="siumei" onclick="applyPreset('siumei')">1.燒臘檔</button>
-          <button type="button" class="ps-pill" data-preset="breakfast" onclick="applyPreset('breakfast')">2.茶記早餐</button>
-          <button type="button" class="ps-pill active" data-preset="chachaan" onclick="applyPreset('chachaan')">3.冰室下午茶</button>
-          <button type="button" class="ps-pill" data-preset="dimsum" onclick="applyPreset('dimsum')">4.茶樓點心紙</button>
-          <button type="button" class="ps-pill" data-preset="seafood" onclick="applyPreset('seafood')">5.海鮮大排檔</button>
-          <button type="button" class="ps-pill" data-preset="street" onclick="applyPreset('street')">6.街頭小食街</button>
-          <button type="button" class="ps-pill" data-preset="drinks" onclick="applyPreset('drinks')">7.黑金水吧</button>
-          <button type="button" class="ps-pill" data-preset="seasonal" onclick="applyPreset('seasonal')">8.★主廚限定大圖</button>
         </div>
       </div>
     </div>
@@ -1976,7 +2960,7 @@
         <img id="dtPhoto" class="detail-hero hidden" alt="" />
         <div class="jyut-bar">
           <span class="jyut-pill" id="dtJyut">粵拼 —</span>
-          <button type="button" class="btn sky sm" id="dtSpeakBtn" onclick="playCantonese(currentDetailDish && currentDetailDish.zh)">🔊 粵語朗讀</button>
+          <button type="button" class="btn sky sm" id="dtSpeakBtn" onclick="playCantonese(currentDetailDish && currentDetailDish.zh)"><svg class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg> <span id="dtSpeakLbl">粵語朗讀</span></button>
           <span style="margin-left:auto;font-size:18px;font-weight:900;color:var(--navy);" id="dtPrice"></span>
         </div>
         <div class="story-block"><strong id="dtWhatLbl">What it is · 這是什麼</strong><p id="dtWhat"></p></div>
@@ -2025,7 +3009,7 @@
       </div>
       <div class="dialog-actions">
         <button type="button" class="btn danger" id="clearOrderBtn" onclick="clearGuestOrder()">清空</button>
-        <button type="button" class="btn primary" id="speakOrderBtn" onclick="speakFullCantoneseOrder()">🔊 粵語讀出整份點單</button>
+        <button type="button" class="btn primary" id="speakOrderBtn" onclick="speakFullCantoneseOrder()"><svg class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg> <span id="speakOrderLbl">粵語讀出整份點單</span></button>
       </div>
     </div>
   </dialog>
@@ -2051,7 +3035,7 @@
   <dialog id="corpusDialog" class="wide-dialog">
     <div class="dlg-inner">
       <div class="dlg-head">
-        <h3>📚 Taste &amp; Tale 330 道中英粵核實詞庫全景</h3>
+        <h3>📚 茵夢 · 味典 · 330 道中英粵核實詞庫全景</h3>
         <button type="button" class="dlg-close" onclick="closeDialog('corpusDialog')">關閉</button>
       </div>
       <div class="dlg-body">
@@ -2332,6 +3316,55 @@
     let ecoPrint = false, activePresetKey = 'chachaan', hasManualEdits = false;
     let compactPrint = false;
     let hidePrintPhotos = false;
+    let showCropMarks = false;
+    const UI_SCRIPT_MAP = {
+      brandTitle: ['茵夢 · 味典', '茵梦 · 味典'],
+      tabOwner: ['老闆工作台', '老板工作台'],
+      tabGuest: ['顧客掃碼端', '顾客扫码端'],
+      tabCommercial: ['商業定制', '商业定制'],
+      heroTitle: ['以譯載道 · 讓香港飲食文化走向世界', '以译载道 · 让香港饮食文化走向世界'],
+      heroSub: ['以標準三語創譯、粵拼語音與印刷級典藏排版，讓每一張在地餐牌都成為款待世界旅人的文化名片。', '以标准三语创译、粤拼语音与印刷级典藏排版，让每一张在地餐牌都成为款待世界旅人的文化名片。'],
+      btnPrintStudio: ['進入印刷排版工作室', '进入印刷排版工作室'],
+      btnShopSettings: ['店舖資料設置', '店铺资料设置'],
+      btnGuestPreview: ['預覽顧客導覽 →', '预览顾客导览 →'],
+      btnAddDish: ['添加菜品', '添加菜品'],
+      btnProofread: ['校對中心', '校对中心'],
+      btnCorpus: ['330 道核實詞庫', '330 道核实词库'],
+      btnDrafts: ['版本庫', '版本库'],
+      btnBatchPhotos: ['批量配菜圖', '批量配菜图'],
+      btnExportJson: ['匯出 JSON', '导出 JSON'],
+      btnExportCsv: ['匯出 CSV', '导出 CSV'],
+      btnImport: ['匯入檔 (.json / .csv)', '导入档 (.json / .csv)'],
+      curMenuTitle: ['當前菜單', '当前菜单']
+    };
+    const EXTRA_T2S = {'夢':'梦','譯':'译','載':'载','讓':'让','飲':'饮','標':'标','準':'准','語':'语','創':'创','粵':'粤','級':'级','與':'与','為':'为','張':'张','闆':'板','臺':'台','顧':'顾','掃':'扫','碼':'码','業':'业','舖':'铺','資':'资','設':'设','覽':'览','導':'导','對':'对','實':'实','詞':'词','庫':'库','圖':'图','匯':'汇','當':'当','電':'电','話':'话','灣':'湾','軒':'轩','詩':'诗','銅':'铜','鑼':'锣','鐵':'铁','觀':'观','壽':'寿','買':'买','賣':'卖','場':'场','廳':'厅','區':'区','龍':'龙','鳳':'凤','臘':'腊','鮮':'鲜','爐':'炉','統':'统','點':'点','樓':'楼','紙':'纸','選':'选','組':'组','購':'购','膠':'胶','計':'计','價':'价','單':'单','請':'请','員':'员','確':'确','認':'认','戰':'战','鬥':'斗','湯':'汤','凍':'冻','熱':'热','轉':'转','雙':'双','麵':'面','飯':'饭','雞':'鸡','鴨':'鸭','鵝':'鹅','豬':'猪','魚':'鱼','蝦':'虾','鹹':'咸','檸':'柠','紅':'红','綠':'绿','園':'园','條':'条','薑':'姜','蔥':'葱','絲':'丝','襪':'袜','濃':'浓','靚':'靓','懷':'怀','舊':'旧','風':'风','製':'制','陳':'陈','調':'调','鎮':'镇','閱':'阅','發':'发','無':'无','僅':'仅','體':'体','簡':'简','開':'开','關':'关','閉':'闭','緊':'紧','湊':'凑','頁':'页','線':'线','網':'网','連':'连','結':'结','備':'备','註':'注','類':'类','處':'处','變':'变','動':'动','過':'过','護':'护','隱':'隐','顯':'显','現':'现','還':'还','給':'给','錢':'钱','總':'总','預':'预','離':'离','檔':'档','專':'专','屬':'属','際':'际','會':'会','驗':'验','訂':'订','裝':'装','飾':'饰','藝':'艺','術':'术','華':'华','國':'国','環':'环','節':'节','慶':'庆','時':'时','間':'间','應':'应','齊':'齐','優':'优','贈':'赠','號':'号','彌':'弥','靈':'灵','頓':'顿','吳':'吴','寧':'宁','頭':'头','興':'兴','廟':'庙','廚':'厨','傳':'传','遊':'游','鑊':'镬','氣':'气','減':'减','務':'务','費':'费'};
+    const SHOP_HK_CACHE = {};
+    function toSimpKeepCase(str) {
+      if (!str) return '';
+      return str.split('').map(ch => T2S[ch] || EXTRA_T2S[ch] || ch).join('');
+    }
+    function applyScriptToUiAndShop(mode) {
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const pair = UI_SCRIPT_MAP[el.dataset.i18n];
+        if (pair) el.innerText = mode === 'sc' ? pair[1] : pair[0];
+      });
+      ['fShop','fAddr','fHours','fPromo','fSub','fAddon','fColTitles','fDimsumTiers'].forEach(id => {
+        const el = document.getElementById(id);
+        if (!el) return;
+        if (mode === 'sc') {
+          if (!SHOP_HK_CACHE[id] || toSimpKeepCase(SHOP_HK_CACHE[id]) !== el.value) SHOP_HK_CACHE[id] = el.value;
+          el.value = toSimpKeepCase(el.value);
+        } else if (SHOP_HK_CACHE[id] && toSimpKeepCase(SHOP_HK_CACHE[id]) === el.value) {
+          el.value = SHOP_HK_CACHE[id];
+        }
+      });
+    }
+    function updateDynamicPageRule() {
+      const el = document.getElementById('dynamicPageRule');
+      if (!el) return;
+      const isTrueA5 = (formatMode === 'tent' && !showCropMarks);
+      el.textContent = isTrueA5 ? '@page { size: A5 portrait; margin: 0; }' : '@page { size: A4 portrait; margin: 0; }';
+    }
     let langMode = 'bi';
     let guestLang = 'bi';
     let guestAllergenFilter = 'all';
@@ -2410,14 +3443,17 @@
           if (lib && toSimp(item.zh) === toSimp(lib.zh_sc || lib.zh)) item.zh = dishDisplayZh(lib);
         }
       });
+      applyScriptToUiAndShop(mode);
       renderAll();
     }
 
     function getShopData() {
       return {
         shop: document.getElementById('fShop').value.trim() || '港式食肆',
+        shopEn: (document.getElementById('fShopEn') && document.getElementById('fShopEn').value.trim()) || '',
         phone: document.getElementById('fPhone').value.trim(),
         addr: document.getElementById('fAddr').value.trim(),
+        addrEn: (document.getElementById('fAddrEn') && document.getElementById('fAddrEn').value.trim()) || '',
         hours: document.getElementById('fHours').value.trim(),
         promo: document.getElementById('fPromo').value.trim(),
         sub: document.getElementById('fSub').value.trim(),
@@ -2465,6 +3501,8 @@
       const total = activeItems.length;
       const mk = (arr, inc) => {
         const o = { s: s.shop, p: s.phone, a: s.addr, h: s.hours, m: arr };
+        if (inc && s.shopEn) o.se = s.shopEn;
+        if (inc && s.addrEn) o.ae = s.addrEn;
         if (inc && s.addon) o.d = s.addon;
         if (scriptMode === 'sc') o.k = 'sc';
         return o;
@@ -2550,7 +3588,7 @@
             sig: true, verified: !!((leg ? arr[5] : arr[3]) || (leg ? arr[7] : arr[5])), photo: ''
           };
         });
-        return { shop: p.s || '港式食肆', phone: p.p || '', addr: p.a || '', hours: p.h || '', sub: p.u || '', addon: p.d || '', items };
+        return { shop: p.s || '港式食肆', shopEn: p.se || '', phone: p.p || '', addr: p.a || '', addrEn: p.ae || '', hours: p.h || '', sub: p.u || '', addon: p.d || '', items };
       } catch (e) { return null; }
     }
 
@@ -2571,15 +3609,50 @@
       return !!d.verified && getMissingFields(d).length === 0;
     }
 
+    function hasKnownDishPhoto(d) {
+      if (d.photo) return true;
+      const simp = toSimp(d.zh).replace(/\s+/g, '');
+      return BUILTIN_PHOTO_RULES.some(([kw, key]) => simp.includes(kw) && EMBEDDED_PHOTOS[key]);
+    }
     function updateSummaryHeader() {
       const s = getShopData();
+      const total = menuItems.length;
       const pending = menuItems.filter(d => !isDishComplete(d)).length;
+      const verified = total - pending;
       const soldOutCnt = menuItems.filter(d => d.soldOut).length;
+      const photoCnt = menuItems.filter(hasKnownDishPhoto).length;
       document.getElementById('shopName').innerText = s.shop;
-      document.getElementById('shopMeta').innerText = `${menuItems.length} 道菜${soldOutCnt ? '（' + soldOutCnt + ' 沽清）' : ''} · ${pending} 道待校對 · ${styleLabel(styleMode)} (${formatLabel(formatMode)})`;
+      document.getElementById('shopMeta').innerText = `${s.addr || '香港本地食肆'} · ${s.hours || '全日供應'}${soldOutCnt ? ' · ' + soldOutCnt + ' 道已沽清' : ''}`;
+      const styleTag = document.getElementById('heroStyleTag');
+      if (styleTag) styleTag.innerText = `${styleLabel(styleMode)} · ${formatLabel(formatMode)}`;
+      const kDish = document.getElementById('kpiDishCnt');
+      const kVer = document.getElementById('kpiVerifiedCnt');
+      const kPho = document.getElementById('kpiPhotoCnt');
+      if (kDish) kDish.innerText = `${total} 道`;
+      if (kVer) kVer.innerText = total ? `${Math.round((verified / total) * 100)}%` : '—';
+      if (kPho) kPho.innerText = `${photoCnt} / ${total}`;
       const prBadge = document.getElementById('prBadge');
       prBadge.innerText = pending > 0 ? `${pending} 待核` : '全部已核';
       prBadge.className = 'badge-cnt' + (pending > 0 ? '' : ' ok');
+
+      // Render live Hero 3-photo bento mosaic & mini dish preview
+      const mosaic = document.getElementById('heroPhotoMosaic');
+      const miniList = document.getElementById('heroMiniList');
+      if (mosaic) {
+        const withPhoto = menuItems.filter(hasKnownDishPhoto);
+        const picks = [...withPhoto, ...menuItems.filter(d => !hasKnownDishPhoto(d))].slice(0, 3);
+        while (picks.length < 3) picks.push(null);
+        mosaic.innerHTML = picks.map((d, idx) => {
+          const cls = idx === 0 ? 'hp-tile main' : 'hp-tile';
+          if (!d) return `<div class="${cls}">餐牌預覽</div>`;
+          return `<div class="${cls}">${renderDishImgTag(d, '', 'width:100%;height:100%;object-fit:cover;', true)}<span style="display:none;padding:6px;text-align:center;">${escHtml(d.zh)}</span><span class="hp-tile-lbl">${escHtml(d.zh)}</span></div>`;
+        }).join('');
+      }
+      if (miniList) {
+        miniList.innerHTML = menuItems.slice(0, 3).map(d =>
+          `<div class="hp-mini-row"><b>${escHtml(d.zh)}</b><span class="en">${escHtml((d.en || '').slice(0, 20))}</span><i class="hp-leader"></i><span class="pr">${escHtml(d.price1 || '')}</span></div>`
+        ).join('') || `<div class="hp-mini-row"><span class="muted">點擊添加菜品開始製作餐牌</span></div>`;
+      }
     }
     function styleLabel(m) {
       return ({ heritage:'老字號燒臘', cafe:'新派冰室', dimsum:'茶樓點心', seafood:'海鮮大排檔', chain:'街頭小食', goldcard:'黑金水吧', featured:'主廚限定大圖' })[m] || m;
@@ -2866,10 +3939,10 @@
         chips: { all:'全部', peanut:'不含花生/堅果', shellfish:'不含甲殼/魷魚', dairy:'不含乳製品', gluten:'不含麩質' },
         cats: { all:'全部菜式', roast:'燒臘主食', noodle:'粉麵粥飯', dimsum:'點心小食', drink:'飲品甜品', seafood:'海鮮小菜' },
         empty: '當前篩選條件下沒有符合的菜式。',
-        add: '＋ 加入點單', soldOut: '今日售罄', fab: '🗣️ 給店員看', safe: '無常見致敏原',
+        add: '＋ 加入點單', soldOut: '今日售罄', fab: '給店員看', safe: '無常見致敏原',
         alFilterNote: '🛡️ 安全優先：已自動隱藏含該致敏原及每日配料浮動（Varies）的菜式。',
         whatLbl: 'What it is · 這是什麼', howLbl: 'How to eat · 怎麼吃 / 點單暗語', originLbl: 'The name · 名字由來與文化故事',
-        alPrefix: '⚠️ 過敏原提示：', tts: '🔊 粵語朗讀', jyutPrefix: '粵拼 ',
+        alPrefix: '⚠️ 過敏原提示：', tts: '粵語朗讀', jyutPrefix: '粵拼 ',
         addDetail: '＋ 加入點單溝通卡', est: '預計總計',
         ordTitle: '🗣️ 港式點單溝通卡 · Waiter Order Card',
         ordClose: '關閉',
@@ -2879,7 +3952,7 @@
         ordAllergyTitle: '🚨 飲食禁忌與外賣提示店員：',
         ordAlertLabels: { peanut:'花生/堅果過敏', shellfish:'甲殼海鮮過敏', nospicy:'唔食辣 / 走辣', takeaway:'全部外賣打包' },
         ordClear: '清空',
-        ordSpeak: '🔊 粵語讀出整份點單',
+        ordSpeak: '粵語讀出整份點單',
         ordAccess: '此卡片可供海外遊客、聽障人士或語言不通的顧客直接向店員展示。<br />Designed for tourists, deaf/hard-of-hearing guests, and non-Cantonese diners to show directly to staff.',
         dtBack: '返回列表'
       },
@@ -2999,8 +4072,13 @@
     function renderGuestList() {
       const s = getShopData();
       const t = GUEST_UI[guestLang] || GUEST_UI.bi;
-      document.getElementById('guestShopName').innerText = s.shop;
-      document.getElementById('guestShopMeta').innerText = `${s.addr}${s.hours ? ' · ' + s.hours : ''}${s.phone ? ' · ☎️ ' + s.phone : ''}`;
+      if (guestLang === 'en' && s.shopEn) {
+        document.getElementById('guestShopName').innerText = s.shopEn;
+        document.getElementById('guestShopMeta').innerText = `${s.shop}${s.addrEn ? ' · ' + s.addrEn : (s.addr ? ' · ' + s.addr : '')}${s.phone ? ' · Tel: ' + s.phone : ''}`;
+      } else {
+        document.getElementById('guestShopName').innerText = s.shop;
+        document.getElementById('guestShopMeta').innerText = `${s.addr}${s.hours ? ' · ' + s.hours : ''}${s.phone ? ' · Tel: ' + s.phone : ''}`;
+      }
       document.getElementById('guestSearch').placeholder = t.searchPh;
       document.querySelectorAll('#allergenChips .chip').forEach(btn => {
         const k = btn.dataset.allergen;
@@ -3103,7 +4181,7 @@
       document.getElementById('dtTitle').innerText = guestLang === 'en' ? (d.en || d.zh) : d.zh;
       document.getElementById('dtSub').innerText = guestLang === 'en' ? d.zh : (d.en || '');
       document.getElementById('dtJyut').innerText = d.jyut ? `${t.jyutPrefix}${d.jyut}` : '—';
-      document.getElementById('dtSpeakBtn').innerText = t.tts;
+      const _dtSp = document.getElementById('dtSpeakLbl'); if (_dtSp) _dtSp.innerText = t.tts;
       const priceText = (d.price2 && d.price2 !== d.price1) ? `${d.price1} / ${d.price2}` : (d.price1 || '');
       document.getElementById('dtPrice').innerText = priceText;
       document.getElementById('dtWhatLbl').innerText = t.whatLbl;
@@ -3201,7 +4279,7 @@
       document.getElementById('closeOrderBtn').innerText = t.ordClose;
       document.getElementById('orderAllergyTitle').innerText = t.ordAllergyTitle;
       document.getElementById('clearOrderBtn').innerText = t.ordClear;
-      document.getElementById('speakOrderBtn').innerText = t.ordSpeak;
+      const _soSp = document.getElementById('speakOrderLbl'); if (_soSp) _soSp.innerText = t.ordSpeak;
       document.getElementById('orderAccessibilityNote').innerHTML = t.ordAccess;
       document.querySelectorAll('[data-alert-lbl]').forEach(sp => {
         const k = sp.dataset.alertLbl;
@@ -3311,7 +4389,13 @@
       document.getElementById('ecoPrintCheck').checked = ecoPrint;
       const cp = document.getElementById('compactPrintCheck'); if (cp) cp.checked = compactPrint;
       const hp = document.getElementById('hidePhotosCheck'); if (hp) hp.checked = hidePrintPhotos;
+      const cm = document.getElementById('cropMarksCheck'); if (cm) cm.checked = showCropMarks;
+      const cmWrap = document.getElementById('cropMarksWrap');
+      if (cmWrap) cmWrap.style.display = (formatMode === 'tent') ? 'inline-flex' : 'none';
+      const sel = document.getElementById('psPresetSelect');
+      if (sel && activePresetKey) sel.value = activePresetKey;
       document.querySelectorAll('[data-preset]').forEach(b => b.classList.toggle('active', b.dataset.preset === activePresetKey));
+      updateDynamicPageRule();
     }
     function changeFormat(fmt) {
       formatMode = fmt;
@@ -3323,9 +4407,16 @@
     }
     function changeStyle(mode) {
       styleMode = mode;
+      if (formatMode === 'order' && mode !== 'dimsum') formatMode = 'a4';
       syncPrintToolbarPills();
       updateSummaryHeader();
       renderOwnerList();
+      renderPaper();
+      scheduleAutoSave();
+    }
+    function toggleCropMarks(checked) {
+      showCropMarks = !!checked;
+      updateDynamicPageRule();
       renderPaper();
       scheduleAutoSave();
     }
@@ -3425,7 +4516,7 @@
       // 智能豐滿係數：A4 標準版菜品偏少時自動放大字體與菜圖，避免頁面下半部空蕩
       const lushThreshold = ({ heritage: 13, cafe: 11, dimsum: 15, seafood: 11, chain: 7, goldcard: 9, featured: 0 })[styleMode] || 0;
       const isAutoLush = !compactPrint && !hidePrintPhotos && formatMode !== 'tent' && printList.length > 0 && printList.length <= lushThreshold;
-      paper.className = `menu-paper style-${styleMode} fmt-${formatMode} ${ecoPrint ? 'eco-print' : ''} ${compactPrint ? 'compact-print' : ''} ${hidePrintPhotos ? 'no-photos' : ''} ${isAutoLush ? 'auto-lush' : ''}`;
+      paper.className = `menu-paper style-${styleMode} fmt-${formatMode} ${ecoPrint ? 'eco-print' : ''} ${compactPrint ? 'compact-print' : ''} ${hidePrintPhotos ? 'no-photos' : ''} ${isAutoLush ? 'auto-lush' : ''} ${showCropMarks && formatMode === 'tent' ? 'show-crop-marks' : ''}`;
       const qrSvg = makeQRSvg(buildShareUrl());
       updateQrCapacityBadge();
       const qrFooter = buildQrFooterHtml(s, qrSvg);
@@ -3613,6 +4704,9 @@
           </div>
           ${qrFooter}`;
       }
+      if (formatMode === 'tent') {
+        paper.insertAdjacentHTML('beforeend', '<div class="crop-marks-layer" aria-hidden="true"><span class="crop-mark tl"></span><span class="crop-mark tr"></span><span class="crop-mark bl"></span><span class="crop-mark br"></span></div>');
+      }
       requestAnimationFrame(() => updatePageFitBadge());
     }
 
@@ -3712,7 +4806,7 @@
     function exportMenuJSON() {
       const s = getShopData();
       const safe = (s.shop || 'restaurant').replace(/[\\/:*?"<>|\s]+/g, '_');
-      triggerDownload(`${safe}_TasteTale_Menu.json`, JSON.stringify({ app:'Taste & Tale', version:'5.9', styleMode, formatMode, scriptMode, shopInfo: s, items: menuItems }, null, 2), 'application/json;charset=utf-8');
+      triggerDownload(`${safe}_YinMeng_Atelier_Menu.json`, JSON.stringify({ app:'茵夢·味典 YINMENG ATELIER', version:'6.3', styleMode, formatMode, scriptMode, shopInfo: s, items: menuItems }, null, 2), 'application/json;charset=utf-8');
     }
     function csvEsc(v) { return '"' + String(v == null ? '' : v).replace(/"/g, '""') + '"'; }
     function exportProofreadCSV() {
@@ -3788,15 +4882,17 @@
     }
 
     // 本地自動暫存與版本庫
-    const DRAFT_KEY = 'taste_tale_drafts_v41', AUTO_KEY = 'taste_tale_autosave_v59';
+    const DRAFT_KEY = 'taste_tale_drafts_v41', AUTO_KEY = 'yinmeng_atelier_autosave_v63';
     let autoTimer = null;
     function captureStateObject() {
-      return { ...getShopData(), styleMode, formatMode, ecoPrint, compactPrint, hidePrintPhotos, langMode, scriptMode, items: menuItems, updatedAt: new Date().toLocaleString('zh-HK', { hour12: false }) };
+      return { ...getShopData(), styleMode, formatMode, ecoPrint, compactPrint, hidePrintPhotos, showCropMarks, langMode, scriptMode, items: menuItems, updatedAt: new Date().toLocaleString('zh-HK', { hour12: false }) };
     }
     function applyStateObject(p) {
       if (p.shop !== undefined) document.getElementById('fShop').value = p.shop;
+      if (p.shopEn !== undefined && document.getElementById('fShopEn')) document.getElementById('fShopEn').value = p.shopEn;
       if (p.phone !== undefined) document.getElementById('fPhone').value = p.phone;
       if (p.addr !== undefined) document.getElementById('fAddr').value = p.addr;
+      if (p.addrEn !== undefined && document.getElementById('fAddrEn')) document.getElementById('fAddrEn').value = p.addrEn;
       if (p.hours !== undefined) document.getElementById('fHours').value = p.hours;
       if (p.promo !== undefined) document.getElementById('fPromo').value = p.promo;
       if (p.sub !== undefined) document.getElementById('fSub').value = p.sub;
@@ -3808,6 +4904,7 @@
       if (p.ecoPrint !== undefined) ecoPrint = !!p.ecoPrint;
       if (p.compactPrint !== undefined) compactPrint = !!p.compactPrint;
       if (p.hidePrintPhotos !== undefined) hidePrintPhotos = !!p.hidePrintPhotos;
+      if (p.showCropMarks !== undefined) showCropMarks = !!p.showCropMarks;
       if (p.langMode) langMode = p.langMode;
       if (p.scriptMode) {
         scriptMode = p.scriptMode;
@@ -3917,7 +5014,7 @@
     function buildBespokeBrief() {
       const q = computeBespokeQuote();
       return [
-        '【Taste & Tale 商業來稿定制與三語創譯查詢單】',
+        '【茵夢 · 味典 YINMENG ATELIER｜商業來稿定制與三語創譯查詢單】',
         `店舖名稱：${document.getElementById('bContactShop').value.trim() || '未填寫'}`,
         `聯絡電話 / WhatsApp：${document.getElementById('bContactPhone').value.trim() || '未填寫'}`,
         ...q.lines,
@@ -3934,7 +5031,7 @@
     function sendBespokeWhatsApp() { window.open('https://wa.me/?text=' + encodeURIComponent(buildBespokeBrief()), '_blank'); }
     function sendBespokeEmail() {
       const shop = document.getElementById('bContactShop').value.trim() || '餐廳';
-      window.location.href = `mailto:?subject=${encodeURIComponent('[Taste & Tale 來稿定制] ' + shop)}&body=${encodeURIComponent(buildBespokeBrief())}`;
+      window.location.href = `mailto:?subject=${encodeURIComponent('[茵夢·味典 YINMENG ATELIER 來稿定制] ' + shop)}&body=${encodeURIComponent(buildBespokeBrief())}`;
     }
     function copyShareLink() {
       const url = buildShareUrl();
@@ -3990,6 +5087,8 @@
         styleMode = 'heritage'; formatMode = 'a4'; compactPrint = false; hidePrintPhotos = false;
         names = ['叉烧','烧鹅','烧鸭','白切鸡','豉油鸡','烧肉','烧腩仔','乳鸽','烧味双拼饭','四宝饭','油鸡饭','叉烧饭','烧鹅饭','烧鹅濑粉','干炒牛河','白灼菜心'];
         document.getElementById('fShop').value = '十六號碼頭明爐燒味';
+        document.getElementById('fShopEn').value = 'Pier 16 Cantonese Roast House';
+        document.getElementById('fAddrEn').value = 'G/F, 168 Sai Yeung Choi St S, Mong Kok, Kowloon';
         document.getElementById('fPhone').value = '2388 0500';
         document.getElementById('fAddr').value = '九龍旺角西洋菜南街 168 號地下';
         document.getElementById('fHours').value = '11:30 - 21:30';
@@ -4001,6 +5100,8 @@
         styleMode = 'cafe'; formatMode = 'a4'; compactPrint = false; hidePrintPhotos = false;
         names = ['沙嗲牛肉公仔面','菠萝油','炒蛋通粉','肠仔通粉','午餐肉通粉','火腿通粉','香煎鸡扒通粉','番茄牛肉通粉','餐蛋治','蛋牛治','奶油多','奶酱多','丝袜奶茶','冻柠茶'];
         document.getElementById('fShop').value = '彌敦冰室 · 精選早餐';
+        document.getElementById('fShopEn').value = 'Nathan Bing Sutt · Breakfast';
+        document.getElementById('fAddrEn').value = 'G/F, 520 Nathan Rd, Yau Ma Tei, Kowloon';
         document.getElementById('fPhone').value = '2688 0500';
         document.getElementById('fAddr').value = '九龍油麻地彌敦道 520 號地下';
         document.getElementById('fHours').value = '早餐 07:00 - 11:30';
@@ -4011,6 +5112,8 @@
         styleMode = 'cafe'; formatMode = 'a4'; compactPrint = false; hidePrintPhotos = false;
         names = ['西多士','菠萝油','沙嗲牛肉公仔面','丝袜奶茶','干炒牛河','叉烧饭','烧鹅饭','炸鸡髀','猪扒包','餐蛋面','焗猪扒饭','红豆冰','咸柠七','冻柠茶'];
         document.getElementById('fShop').value = '大小姐冰室 · 下午茶';
+        document.getElementById('fShopEn').value = 'Missy Bing Sutt · Afternoon Tea';
+        document.getElementById('fAddrEn').value = 'G/F, 210 Hennessy Rd, Wan Chai, Hong Kong';
         document.getElementById('fPhone').value = '2781 6620';
         document.getElementById('fAddr').value = '香港灣仔軒尼詩道 210 號地下';
         document.getElementById('fHours').value = '下午茶 14:15 - 18:00';
@@ -4021,6 +5124,8 @@
         styleMode = 'dimsum'; formatMode = 'order'; compactPrint = false; hidePrintPhotos = false;
         names = ['虾饺','烧卖','叉烧包','流沙包','豉汁凤爪','蒸排骨','糯米鸡','萝卜糕','牛肉球','潮州粉果','鲜虾水饺','马拉糕','虾肠','牛肉肠','鲜虾腐皮卷','春卷','咸水角','芋角'];
         document.getElementById('fShop').value = '德興茶居 · 傳統點心';
+        document.getElementById('fShopEn').value = 'Tak Hing Tea House · Dim Sum';
+        document.getElementById('fAddrEn').value = '1/F, 98 Wellington St, Central, Hong Kong';
         document.getElementById('fPhone').value = '2544 1890';
         document.getElementById('fAddr').value = '香港中環威靈頓街 98 號一樓';
         document.getElementById('fHours').value = '早午茶市 07:30 - 16:00';
@@ -4031,6 +5136,8 @@
         styleMode = 'seafood'; formatMode = 'a4'; compactPrint = false; hidePrintPhotos = false;
         names = ['避风塘炒蟹','豉椒炒蚬','椒盐鲜鱿','椒盐濑尿虾','姜葱炒蟹','清蒸海鱼','蒜蓉粉丝蒸虾','椒盐九肚鱼','蒜蓉蒸扇贝','上汤焗龙虾','白灼虾','芝士焗龙虾','豉油皇煎虾','椒丝腐乳通菜'];
         document.getElementById('fShop').value = '廟街猛火海鮮大排檔';
+        document.getElementById('fShopEn').value = 'Temple Street Wok & Seafood Stall';
+        document.getElementById('fAddrEn').value = 'G/F, 112 Woosung St, Jordan, Kowloon';
         document.getElementById('fPhone').value = '2384 9912';
         document.getElementById('fAddr').value = '九龍佐敦吳松街 112 號地下';
         document.getElementById('fHours').value = '晚市宵夜 17:30 - 02:00';
@@ -4041,6 +5148,8 @@
         styleMode = 'chain'; formatMode = 'a4'; compactPrint = false; hidePrintPhotos = false;
         names = ['咖喱鱼蛋','牛杂','鸡蛋仔','格仔饼','碗仔翅','煎酿三宝','炸两','臭豆腐','鱼蓉烧卖'];
         document.getElementById('fShop').value = '旺角掃街王 · 港式小食';
+        document.getElementById('fShopEn').value = 'Mong Kok Street Snacks King';
+        document.getElementById('fAddrEn').value = 'G/F, 43 Dundas St, Mong Kok, Kowloon';
         document.getElementById('fPhone').value = '2390 7781';
         document.getElementById('fAddr').value = '九龍旺角登打士街 43 號地下';
         document.getElementById('fHours').value = '12:00 - 23:30';
@@ -4051,6 +5160,8 @@
         styleMode = 'goldcard'; formatMode = 'a4'; compactPrint = false; hidePrintPhotos = false;
         names = ['丝袜奶茶','鸳鸯','红豆冰','咸柠七','冻柠茶','柠乐','阿华田','好立克','杨枝甘露','姜汁撞奶'];
         document.getElementById('fShop').value = '金龍水吧 · 特飲甜品';
+        document.getElementById('fShopEn').value = 'Golden Dragon Tea Bar & Desserts';
+        document.getElementById('fAddrEn').value = 'G/F, 38 Tang Lung St, Causeway Bay, Hong Kong';
         document.getElementById('fPhone').value = '2891 3308';
         document.getElementById('fAddr').value = '香港銅鑼灣登龍街 38 號地下';
         document.getElementById('fHours').value = '全日供應 08:00 - 23:00';
@@ -4061,6 +5172,8 @@
         styleMode = 'featured'; formatMode = 'tent'; compactPrint = false; hidePrintPhotos = false;
         names = ['腊味煲仔饭','避风塘炒蟹','烧鹅','丝袜奶茶'];
         document.getElementById('fShop').value = '主廚限定 · 秋冬王牌推介';
+        document.getElementById('fShopEn').value = "Chef's Seasonal Signature Picks";
+        document.getElementById('fAddrEn').value = 'G/F, 29 Ning Po St, Jordan, Kowloon';
         document.getElementById('fPhone').value = '2612 9088';
         document.getElementById('fAddr').value = '九龍佐敦寧波街 29 號地下';
         document.getElementById('fHours').value = '每日限量 · 晚市供應';
@@ -4083,6 +5196,8 @@
         };
       });
       guestOrder = [];
+      Object.keys(SHOP_HK_CACHE).forEach(k => delete SHOP_HK_CACHE[k]);
+      if (scriptMode === 'sc') applyScriptToUiAndShop('sc');
       syncPrintToolbarPills();
       if (shouldRender) { saveGuestOrderLocal(); renderAll(); }
     }
